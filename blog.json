@@ -1,5 +1,15 @@
 [
   {
+    "id": 566,
+    "date": "Dec 07, 2026",
+    "category": "Industrial Tech",
+    "title": "Texas Power Grid Evolution: Advanced Nuclear Grants Signal a New Era for Industrial Electrical Resilience",
+    "summary": "With $350 million in state funding drawing $1.66 billion in advanced nuclear applications, Texas is laying the groundwork for a decentralized, high-capacity industrial power infrastructure.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the structural shifts occurring within the Texas energy landscape. The Texas Advanced Nuclear Energy Office recently reported an overwhelming response to its $350 million grant initiative for advanced nuclear developers, receiving 78 applications requesting a staggering $1.66 billion in funding. This massive oversubscription underscores a critical market consensus: traditional baseload power generation must evolve to meet the relentless energy demands of modern commercial and industrial (C&I) operations across the Lone Star State.\n\nFor our industrial clients\u2014ranging from petrochemical refineries in the Gulf Coast to sprawling manufacturing hubs in North Texas\u2014grid reliability is the ultimate metric of operational resilience. Advanced Small Modular Reactors (SMRs) and micro-nuclear technologies promise to deliver high-density, carbon-free baseload power directly adjacent to heavy industrial loads. At AECweb, we are already engineering the advanced switchgear, substation tie-ins, and high-voltage distribution architectures required to safely integrate these emerging generation assets. The integration of nuclear energy into our regional grid will fundamentally redefine facility-level electrical design, demanding higher standards of arc-flash safety, automated load shedding, and robust redundancy to match the unmatched capacity of next-generation nuclear power.",
+    "original_title": "Texas has a plan to commercialize advanced nuclear",
+    "image": "images/blog/post_566.jpg"
+  },
+  {
     "id": 565,
     "date": "Dec 07, 2026",
     "category": "Industrial Tech",
