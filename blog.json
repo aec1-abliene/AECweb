@@ -1,5 +1,15 @@
 [
   {
+    "id": 567,
+    "date": "Dec 08, 2026",
+    "category": "Industrial Tech",
+    "title": "The Rising Cost of Power Generation: What Texas Industrials Must Learn from Kentucky's 19% Gas Project Surge",
+    "summary": "Recent 19% cost overruns on a major gas-fired power project signal escalating supply chain pressures that will inevitably impact commercial and industrial infrastructure expansion across Texas. AECweb analyzes what facility operators must do to maintain operational resilience.",
+    "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I keep a close eye on national utility trends, and recent disclosures from Kentucky\u2014where Louisville Gas and Electric (LG&E) and Kentucky Utilities (KU) announced a staggering 19% price surge for a 645-MW gas-fired unit, pushing estimates to $1.68 billion\u2014should serve as a major red flag for Texas industrial operators. Citing severe market volatility and fierce competition for heavy electrical equipment, high-voltage contractors, and specialized components, this cost escalation is not an isolated incident. It is a symptom of a broader, nationwide bottleneck in power generation and infrastructure buildout.\n\nFor commercial and industrial (C&I) facilities across the Lone Star State, the implications of this tightening market are profound. As ERCOT faces unprecedented demand driven by data centers, manufacturing reshoring, and population growth, the cost of securing reliable, behind-the-meter or grid-tied generation is skyrocketing. Lead times for large-scale transformers, switchgear, and turbine components continue to stretch into years rather than months. Facility executives and plant managers must pivot away from reactive planning and embrace proactive microgrid integration, aggressive energy efficiency audits, and strategic electrical infrastructure hardening. At AECweb, we advise our industrial partners to lock in long-term supply chains and engineering partnerships now to insulate their capital expenditures from compounding market volatility.",
+    "original_title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
+    "image": "images/blog/post_567.jpg"
+  },
+  {
     "id": 566,
     "date": "Dec 07, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Bidirectional EV charging holds immense promise for Texas's commercial and industrial grid resilience, despite current technological and cost challenges, signaling a future where fleet vehicles become critical grid assets.",
     "content": "The concept of bidirectional electric vehicle (EV) charging, often referred to as Vehicle-to-Grid (V2G) or Vehicle-to-Everything (V2X), represents a pivotal advancement in energy management. For Texas, with its dynamic energy landscape and increasing demand on the ERCOT grid, the potential for EVs to act as distributed energy resources is transformative. While industry news highlights current obstacles such as elevated initial costs and the need for more complete technological solutions, experts universally agree that carefully designed utility programs and the next generation of advanced charging infrastructure will unlock significant value. This value extends not just to individual consumers but, more critically, to the overarching stability and resilience of the electrical grid, especially concerning the operational continuity of commercial and industrial facilities.\n\nFor our commercial and industrial clients across Texas, this evolving landscape presents both challenges and unparalleled opportunities. Implementing bidirectional charging requires a robust, intelligent electrical infrastructure capable of managing power flow in two directions, integrating seamlessly with building management systems, and interacting effectively with utility signals. AECweb understands that strategic adoption of V2G/V2X technology offers businesses the ability to monetize fleet assets, drastically reduce demand charges, provide critical backup power during grid events, and enhance overall operational resilience. As we move towards a future where fleet vehicles are not just transportation but mobile energy storage units, AECweb is poised to design, install, and maintain the sophisticated electrical systems required to harness this potential, ensuring our Texas industrial and commercial partners remain at the forefront of energy innovation and grid independence.",
     "original_title": "What is holding back bidirectional EV charging as a grid resource?",
-    "image": "images/blog/post_547.jpg"
+    "image": "logo.png"
   },
   {
     "id": 546,
