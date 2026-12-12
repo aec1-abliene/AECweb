@@ -1,5 +1,15 @@
 [
   {
+    "id": 572,
+    "date": "Dec 12, 2026",
+    "category": "Industrial Tech",
+    "title": "The Texas Data Center Gold Rush: Engineering Operational Resilience Amid Speculative Grid Demand",
+    "summary": "Recent audits reveal that a vast majority of planned data centers in Texas lack end-use contracts, posing critical capacity and reliability challenges for commercial and industrial electrical infrastructure.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I have been closely tracking the recent grid operator audits concerning the unprecedented influx of data center proposals across Texas. The findings are staggering: a significant majority of these massive planned facilities currently operate without an end-use customer under contract. This reveals a heavily speculative buildout, one that places unprecedented, unvetted pressure on our state\u2019s electrical infrastructure and heavily relies on grid-supplied power rather than independent microgrid generation.\n\nFor our commercial and industrial clients across the Lone Star State, this speculative surge introduces complex variables regarding power availability, rate volatility, and long-term grid stability. Industrial facilities\u2014ranging from manufacturing plants to midstream oil and gas operations\u2014depend on absolute operational resilience. When speculative mega-loads queue up for interconnections without finalized operational footprints, it creates a bottleneck of uncertainty for utility planning and transmission capacity. At AECweb, we advise our industrial partners to fortify their internal power architectures through advanced load management, redundant switchgear, and on-site auxiliary generation. Navigating the ERCOT market under these shifting conditions requires a proactive engineering strategy to ensure your operations remain insulated from the ripple effects of speculative demand.",
+    "original_title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+    "image": "logo.png"
+  },
+  {
     "id": 571,
     "date": "Dec 11, 2026",
     "category": "Industrial Tech",
