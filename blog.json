@@ -1,5 +1,15 @@
 [
   {
+    "id": 577,
+    "date": "Dec 17, 2026",
+    "category": "Industrial Tech",
+    "title": "Edge Computing and Fleet Electrification: The New Frontier for Texas Industrial Power Resilience",
+    "summary": "Highland Electric Fleets' integration of edge compute into bus yards reveals innovative ways to maximize power utilization without costly grid upgrades, setting a precedent for commercial and industrial electrical infrastructure in Texas.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am constantly evaluating how emerging technologies intersect with heavy industrial power demands. Recent industry developments, such as Highland Electric Fleets' integration of edge computing into heavy-duty transport depots, highlight a transformative shift in how we approach high-density electrical loads. By deploying localized data processing centers at 2-5 MW fleet sites, operators can roughly quadruple their power utilization efficiency. This ingenious approach effectively manages heavy EV charging demands without necessitating immediate, highly disruptive onsite generation or waiting years for local utility grid infrastructure upgrades.\n\nFor commercial and industrial operators across Texas, this model offers a masterclass in operational resilience and load management. Navigating the unique pressures of the ERCOT market requires forward-thinking electrical design that maximizes existing capacity while mitigating the risks of grid bottlenecks. Integrating edge compute architecture with large-scale industrial electrical systems allows facilities to intelligently cycle loads, optimize charging schedules, and harness localized data analytics in real-time. At AECweb, we view this technological convergence not just as a fleet management solution, but as a blueprint for resilient industrial electrification that keeps Texas businesses powered, efficient, and future-proofed.",
+    "original_title": "Highland Electric Fleets adding edge compute to school bus yards",
+    "image": "images/blog/post_577.jpg"
+  },
+  {
     "id": 576,
     "date": "Dec 16, 2026",
     "category": "Industrial Tech",
