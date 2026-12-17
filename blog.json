@@ -1,5 +1,15 @@
 [
   {
+    "id": 579,
+    "date": "Dec 17, 2026",
+    "category": "Industrial Tech",
+    "title": "FERC Governance Challenge: What Texas Industrials Must Learn from PJM's Regulatory Gridlock",
+    "summary": "Recent multi-state FERC complaints targeting PJM Interconnection highlight the volatility of regional grid governance, underscoring why Texas commercial and industrial facilities must prioritize on-site electrical resilience and microgrid strategies.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I continuously monitor how regional grid operator disputes and federal regulatory shifts impact heavy commercial and industrial operations. Recently, multiple states filed a landmark complaint at the Federal Energy Regulatory Commission (FERC) challenging PJM Interconnection\u2019s governance structure in light of new permitting reform laws. While this battle is unfolding in the nation's largest wholesale electricity market, the operational implications serve as a vital warning flare for industrial stakeholders right here in the Texas ERCOT market.\n\nRegulatory friction, shifting compliance mandates, and grid congestion directly threaten uptime and capital expenditure planning. When governance structures stall or federal permitting bottlenecks clash with local industrial expansion, facilities face unpredictable capacity pricing and interconnection delays. For Texas manufacturers, data centers, and petrochemical plants, relying solely on the public grid is no longer a sound operational strategy. True industrial resilience demands robust on-site electrical infrastructure, advanced switchgear monitoring, and proactive load management.\n\nAt AECweb, we advise our commercial and industrial partners to treat grid instability as a core operational risk. Mitigating these vulnerabilities requires hardening your internal distribution systems, integrating high-reliability backup generation, and ensuring your medium-voltage infrastructure is engineered for maximum efficiency. Navigating the intersection of federal regulatory turbulence and local power demands requires a seasoned engineering partner who understands the high stakes of Texas industry.\n\nIf your facility needs a comprehensive electrical audit or a resilient infrastructure overhaul to safeguard against shifting power dynamics, contact the engineering team at Abilene Electrical Contractors today.",
+    "original_title": "States file FERC complaint over PJM governance, citing permitting reform law",
+    "image": "logo.png"
+  },
+  {
     "id": 578,
     "date": "Dec 17, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As GE Vernova projects a 5-10 year timeline for Small Modular Reactor cost parity, Texas commercial and industrial facilities must prepare for a massive shift in grid reliability and localized power generation.",
     "content": "Recent industry disclosures from GE Vernova and Constellation Energy highlight a critical inflection point for heavy industry: while conventional nuclear construction costs continue to soar, Small Modular Reactors (SMRs) are on a definitive trajectory to achieve commercial viability within the next decade. For Chief Electrical Engineers and facility directors managing high-demand operations across the Texas grid, this development is not merely academic. ERCOT\u2019s unique constraints, driven by explosive population growth and massive industrial expansion, demand a radical rethink of long-term operational resilience and continuous power strategies.\n\nTraditional baseload power options are facing escalating economic and regulatory pressures, making the 5-10 year SMR horizon a vital planning metric for industrial campuses, data centers, and manufacturing hubs. Integrating localized, scalable nuclear generation will fundamentally alter how heavy industry approaches medium-voltage distribution, switchgear specifications, and microgrid autonomy. At Abilene Electrical Contractors, we advise facility executives to factor this emerging energy paradigm into their 2030-2040 capital expenditure roadmaps today, ensuring their electrical infrastructure is architected to seamlessly interface with the next generation of advanced, high-density power sources.",
     "original_title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
-    "image": "images/blog/post_559.jpg"
+    "image": "logo.png"
   },
   {
     "id": 558,
