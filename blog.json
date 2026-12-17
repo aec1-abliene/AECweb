@@ -1,5 +1,15 @@
 [
   {
+    "id": 578,
+    "date": "Dec 17, 2026",
+    "category": "Industrial Tech",
+    "title": "Radiant\u2019s Kaleidos Microreactor Milestone: What Advanced Nuclear Means for Texas Industrial Infrastructure and Operational Resilience",
+    "summary": "Radiant\u2019s Kaleidos microreactor has achieved first criticality at INL, signaling a transformative shift toward portable, high-reliability baseload power for critical commercial and industrial operations.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am tracking the rapid evolution of advanced energy assets that will soon redefine industrial power distribution and grid independence. Recently, Radiant\u2019s Kaleidos Demonstration Unit (KDU)\u2014a helium-cooled, high-temperature gas reactor (HTGR) utilizing tristructural isotropic (TRISO) fuel\u2014achieved first criticality at Idaho National Laboratory\u2019s DOME facility. This marks a monumental step for the sixth advanced reactor to establish a self-sustaining nuclear chain reaction under DOE authorization, bringing robust micro-generation closer to commercial deployment.\n\nFor Texas commercial and industrial operators navigating the unique volatility of the ERCOT grid, the implications of transportable, inherently safe microreactors like Kaleidos are profound. Industrial facilities requiring uninterrupted, high-capacity power\u2014such as data centers, petrochemical refineries, and large-scale manufacturing plants\u2014cannot afford the downtime associated with conventional grid failures or weather-induced curtailments. The integration of high-temperature gas reactors into heavy industrial microgrids promises a paradigm shift in operational resilience, offering localized baseload generation that operates independently of traditional transmission constraints. At AECweb, we are closely monitoring how these nuclear advancements will interface with high-voltage switchgear, microgrid controllers, and facility-level distribution infrastructure to future-proof the Lone Star State's industrial backbone.",
+    "original_title": "Radiant\u2019s Kaleidos Microreactor Achieves Criticality at INL\u2019s DOME, Advancing Toward Full-Power Demonstration",
+    "image": "logo.png"
+  },
+  {
     "id": 577,
     "date": "Dec 17, 2026",
     "category": "Industrial Tech",
