@@ -1,5 +1,15 @@
 [
   {
+    "id": 586,
+    "date": "Dec 20, 2026",
+    "category": "Industrial Tech",
+    "title": "SMR Integration and Texas Industrial Power: Lessons from the Amazon-Vistra Nuclear Initiative",
+    "summary": "As tech giants invest in Small Modular Reactors (SMRs) like the X-Energy Xe-100 to secure baseload power, Texas industrial and commercial facilities must evaluate how localized nuclear generation will reshape grid reliability and infrastructure resilience.",
+    "content": "Recent filings revealing Amazon's investment in X-Energy's high-temperature, helium-cooled SMRs at Vistra Energy's Beaver Valley site mark a watershed moment for industrial energy procurement. For heavy commercial and industrial operators in Texas, this move underscores a critical reality: the insatiable power demands of hyperscale data centers, advanced manufacturing, and electrification are outpacing traditional grid capacity. SMR technology offers a scalable, carbon-free, and hyper-reliable baseload solution that bypasses the transmission bottlenecks plaguing legacy infrastructure.\n\nAt Abilene Electrical Contractors, we recognize that this national shift toward localized nuclear generation will inevitably influence the Lone Star State's industrial landscape. As ERCOT faces unprecedented load growth, industrial facilities must prepare for a future where high-reliability microgrids and direct-generation partnerships become standard for operational continuity. Integrating these advanced energy assets demands rigorous electrical engineering, fault-tolerant switchgear design, and robust distribution architecture. AECweb remains at the forefront of this industrial evolution, helping our Texas clients engineer power distribution systems resilient enough to meet the demands of the next-generation industrial grid.",
+    "original_title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+    "image": "images/blog/post_586.jpg"
+  },
+  {
     "id": 585,
     "date": "Dec 20, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "With $350 million in state funding drawing $1.66 billion in advanced nuclear applications, Texas is laying the groundwork for a decentralized, high-capacity industrial power infrastructure.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the structural shifts occurring within the Texas energy landscape. The Texas Advanced Nuclear Energy Office recently reported an overwhelming response to its $350 million grant initiative for advanced nuclear developers, receiving 78 applications requesting a staggering $1.66 billion in funding. This massive oversubscription underscores a critical market consensus: traditional baseload power generation must evolve to meet the relentless energy demands of modern commercial and industrial (C&I) operations across the Lone Star State.\n\nFor our industrial clients\u2014ranging from petrochemical refineries in the Gulf Coast to sprawling manufacturing hubs in North Texas\u2014grid reliability is the ultimate metric of operational resilience. Advanced Small Modular Reactors (SMRs) and micro-nuclear technologies promise to deliver high-density, carbon-free baseload power directly adjacent to heavy industrial loads. At AECweb, we are already engineering the advanced switchgear, substation tie-ins, and high-voltage distribution architectures required to safely integrate these emerging generation assets. The integration of nuclear energy into our regional grid will fundamentally redefine facility-level electrical design, demanding higher standards of arc-flash safety, automated load shedding, and robust redundancy to match the unmatched capacity of next-generation nuclear power.",
     "original_title": "Texas has a plan to commercialize advanced nuclear",
-    "image": "images/blog/post_566.jpg"
+    "image": "logo.png"
   },
   {
     "id": 565,
