@@ -1,5 +1,15 @@
 [
   {
+    "id": 587,
+    "date": "Dec 20, 2026",
+    "category": "Industrial Tech",
+    "title": "Future-Proofing Texas Healthcare Infrastructure: Engineering Resilient Electrical Systems for Tomorrow's Challenges",
+    "summary": "As Texas healthcare facilities face escalating operational demands and severe weather vulnerabilities, modern electrical engineering strategies must prioritize redundancy, code compliance, and uninterrupted power resilience.",
+    "content": "In the demanding landscape of Texas commercial and industrial infrastructure, healthcare facilities represent the pinnacle of critical power requirements. Recent industry insights highlight a growing imperative: designing medical facilities not just for current operational loads, but for the complex, high-demand challenges of tomorrow. At Abilene Electrical Contractors, we recognize that modern healthcare engineering goes far beyond standard NEC compliance. It requires a proactive approach to evolving NFPA 99 and NFPA 70 standards, integrating advanced microgrid capabilities, and hardening electrical distribution systems against increasingly unpredictable regional weather events.\n\nFor facility directors and project specifiers across the Lone Star State, operational continuity is non-negotiable. Implementing robust emergency power supply systems (EPSS), intelligent switchgear, and scalable backup generation ensures that critical life-safety loads remain uninterrupted during grid instability. By adopting innovative load-shedding protocols and energy storage integration, Texas hospitals can achieve unprecedented levels of operational resilience. Partnering with a seasoned electrical contractor ensures these complex systems are engineered with precision, safeguarding both patients and facility investments for decades to come.",
+    "original_title": "Know how to design healthcare facilities for tomorrow\u2019s challenges",
+    "image": "images/blog/post_587.jpg"
+  },
+  {
     "id": 586,
     "date": "Dec 20, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent 19% cost overruns on a major gas-fired power project signal escalating supply chain pressures that will inevitably impact commercial and industrial infrastructure expansion across Texas. AECweb analyzes what facility operators must do to maintain operational resilience.",
     "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I keep a close eye on national utility trends, and recent disclosures from Kentucky\u2014where Louisville Gas and Electric (LG&E) and Kentucky Utilities (KU) announced a staggering 19% price surge for a 645-MW gas-fired unit, pushing estimates to $1.68 billion\u2014should serve as a major red flag for Texas industrial operators. Citing severe market volatility and fierce competition for heavy electrical equipment, high-voltage contractors, and specialized components, this cost escalation is not an isolated incident. It is a symptom of a broader, nationwide bottleneck in power generation and infrastructure buildout.\n\nFor commercial and industrial (C&I) facilities across the Lone Star State, the implications of this tightening market are profound. As ERCOT faces unprecedented demand driven by data centers, manufacturing reshoring, and population growth, the cost of securing reliable, behind-the-meter or grid-tied generation is skyrocketing. Lead times for large-scale transformers, switchgear, and turbine components continue to stretch into years rather than months. Facility executives and plant managers must pivot away from reactive planning and embrace proactive microgrid integration, aggressive energy efficiency audits, and strategic electrical infrastructure hardening. At AECweb, we advise our industrial partners to lock in long-term supply chains and engineering partnerships now to insulate their capital expenditures from compounding market volatility.",
     "original_title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
-    "image": "images/blog/post_567.jpg"
+    "image": "logo.png"
   },
   {
     "id": 566,
