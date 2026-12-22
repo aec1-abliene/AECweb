@@ -1,5 +1,15 @@
 [
   {
+    "id": 590,
+    "date": "Dec 22, 2026",
+    "category": "Industrial Tech",
+    "title": "Small Modular Reactors (SMRs): The Future of Resilient Industrial Power in Texas",
+    "summary": "As Texas industries face unprecedented grid strain, emerging Small Modular Reactor (SMR) technology offers a game-changing pathway to dedicated, continuous baseload power for commercial and industrial operations.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, my primary focus is safeguarding the operational continuity of our clients' commercial and industrial facilities. Recent insights from the nuclear sector\u2014specifically interviews with industry leaders like newcleo CEO regarding the rapid development of Small Modular Reactors (SMRs)\u2014signal a monumental shift in how heavy industry will source power in the coming decades. With traditional grid volatility and surging demand driven by population growth and data center expansion across Texas, relying solely on legacy infrastructure is no longer a viable long-term strategy for high-load industrial facilities. SMRs represent a paradigm shift, utilizing nuclear fission to generate reliable, high-temperature industrial steam and electricity on a footprint a fraction of the size of conventional nuclear plants.\n\nFor Texas manufacturers, petrochemical plants, and large-scale commercial operations, integrating SMR technology into regional planning could soon eliminate the vulnerabilities associated with centralized grid failures. Unlike intermittent renewable sources, these advanced reactors\u2014ranging from light-water designs to innovative fast-neutron systems\u2014provide the high-density baseload power essential for heavy industrial processes. At AECweb, we are closely monitoring how these generation assets will interface with heavy-duty switchgear, high-voltage substations, and microgrid architectures. Preparing our electrical infrastructure for the arrival of decentralized, ultra-reliable nuclear generation will require forward-thinking engineering, rigorous safety protocols, and robust distribution frameworks to ensure Texas industry remains the most competitive and resilient manufacturing hub in the nation.",
+    "original_title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
+    "image": "logo.png"
+  },
+  {
     "id": 589,
     "date": "Dec 22, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As Virtual Power Plants (VPPs) evolve to include flexible battery reserves and opt-out capabilities, Texas commercial and industrial facilities must evaluate how decentralized storage impacts their own operational continuity and peak load management.",
     "content": "Recent developments in municipal Virtual Power Plant (VPP) frameworks\u2014such as hardware advancements allowing participants to maintain guaranteed emergency reserves and opt out of high-demand discharge events\u2014signal a maturing landscape for distributed energy resources (DERs). While these programs are currently gaining traction in other regional markets, the underlying engineering philosophy holds massive implications for the Texas power grid. For commercial and industrial (C&I) operators across the Lone Star State, balancing grid participation with uncompromising plant reliability is no longer optional; it is a core pillar of operational resilience.\n\nAt Abilene Electrical Contractors, we advise our industrial clients that integrating advanced energy storage systems (BESS) requires a meticulous approach to microgrid architecture, load shedding, and automated transfer schemes. When designing industrial electrical infrastructure capable of interacting with emerging VPP protocols or ERCOT demand-response mechanisms, engineering teams must ensure that critical loads are permanently segregated from participating assets. Maintaining a non-negotiable state-of-charge reserve guarantees that localized facility shutdowns or sudden grid failures will not compromise safety systems or continuous manufacturing processes. By upgrading switchgear, deploying intelligent switchboard monitoring, and partnering with experienced industrial contractors, Texas facilities can successfully monetize their idle capacity without ever sacrificing the power stability required to keep heavy industry moving.",
     "original_title": "Massachusetts municipal VPP adds another battery option",
-    "image": "images/blog/post_570.jpg"
+    "image": "logo.png"
   },
   {
     "id": 569,
