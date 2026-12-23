@@ -1,5 +1,15 @@
 [
   {
+    "id": 593,
+    "date": "Dec 23, 2026",
+    "category": "Industrial Tech",
+    "title": "Securing the Grid: Why Texas Industrial Facilities Must Eradicate Legacy Access Control Vulnerabilities",
+    "summary": "Outdated physical security infrastructure poses a critical threat to Texas commercial and industrial power assets, bridging the gap between physical vulnerabilities and catastrophic grid compromise.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I frequently witness a dangerous misconception across West Texas industrial and commercial facilities: if a piece of hardware still powers on, it is still doing its job. Nowhere is this false sense of operational security more pronounced\u2014or more hazardous\u2014than in legacy access control infrastructure. Recent industry insights highlight a glaring blind spot in the power sector, where access readers installed over a decade ago continue to grant entry while silently utilizing obsolete, easily cloned authentication protocols. For Texas facilities operating under increasingly rigorous compliance frameworks and facing escalating physical and cyber threat landscapes, treating physical security as a 'set-it-and-forget-it' utility is an unacceptable gamble.\n\nIn the context of the Texas electrical grid and our local industrial base\u2014spanning heavy manufacturing, oil and gas operations, and large-scale commercial complexes\u2014a compromised perimeter is the first domino in a cascading failure. Legacy credentials using low-frequency RFID or unencrypted Wiegand protocols can be intercepted and replicated in seconds, granting unauthorized actors physical access to substations, switchgear rooms, and motor control centers. Operational resilience demands a unified defense posture where physical security and electrical reliability are inextricably linked. Modernizing to encrypted, multi-factor, and role-based access control systems is no longer merely an IT upgrade; it is an essential engineering mandate to safeguard high-voltage assets, prevent prolonged downtime, and protect the uninterrupted power supply our regional economy depends upon.",
+    "original_title": "The Risks of Waiting to Modernize Physical Security in the Power Sector",
+    "image": "logo.png"
+  },
+  {
     "id": 592,
     "date": "Dec 23, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As FERC prepares to exercise its newly granted federal transmission authorities, Texas commercial and industrial facilities must prepare for impending regulatory shifts and grid-interconnection changes that directly impact operational continuity.",
     "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the Federal Energy Regulatory Commission\u2019s (FERC) aggressive rollout of new transmission authorities. While these legislative measures are designed to modernize the aging national grid and fast-track interconnections, they introduce a complex layer of compliance, data collection, and inter-agency coordination that will inevitably ripple down to commercial and industrial (C&I) operations across Texas.\n\nFor industrial facilities in the Lone Star State\u2014many of which operate outside the traditional Eastern and Western interconnections\u2014the intersection of federal mandates and regional grid dynamics requires a proactive engineering strategy. FERC's new powers compel transmission providers to overhaul their data-sharing protocols and compliance frameworks. In the coming months, plant managers and electrical engineers must anticipate tighter scrutiny on power factor corrections, load-shifting capabilities, and grid-tied renewable or backup generation assets. Furthermore, potential staffing bottlenecks within federal agencies could lead to prolonged review cycles for major industrial interconnection requests, making early electrical planning more critical than ever.\n\nAt AECweb, we advise our industrial partners to treat these regulatory developments not merely as administrative burdens, but as catalysts for reinforcing internal operational resilience. Upgrading facility-level switchgear, implementing advanced power monitoring systems, and hardening microgrid infrastructures will insulate your operations from regulatory friction and systemic grid volatility. Navigating this evolving landscape demands deep technical expertise and strategic foresight\u2014qualities that must anchor every capital expenditure in electrical infrastructure moving forward.",
     "original_title": "FERC to flex new transmission powers, but staffing could pose challenge",
-    "image": "images/blog/post_573.jpg"
+    "image": "logo.png"
   },
   {
     "id": 572,
