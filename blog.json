@@ -1,5 +1,15 @@
 [
   {
+    "id": 594,
+    "date": "Dec 23, 2026",
+    "category": "Industrial Tech",
+    "title": "Unlocking Grid Velocity: PPL and Camus Energy Redefine Data Center Power Integration",
+    "summary": "PPL Corporation and Camus Energy's new partnership introduces flexible interconnections, transforming how rapidly data centers can secure power in high-demand industrial corridors.",
+    "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I am tracking the convergence of hyper-scale digital infrastructure and legacy utility grids very closely. The recent announcement that PPL Corporation and Camus Energy are partnering to deploy flexible interconnection frameworks marks a pivotal shift for commercial and industrial (C&I) developments. In high-growth technology markets like Texas\u2014where the dash for electrical capacity tests the limits of ERCOT's substations and transmission lines\u2014the traditional 'first-come, first-served' interconnection queue is no longer viable.\n\nCamus Energy\u2019s advanced grid orchestration platform, combined with PPL\u2019s utility-scale distribution network, introduces real-time situational awareness and dynamic capacity allocation. For industrial facility operators and data center developers, this means a drastically reduced 'speed to power.' Instead of waiting years for heavy copper and transformer upgrades, flexible interconnections utilize automated load-curtailment and advanced edge intelligence to squeeze maximum capacity out of existing infrastructure safely. At AECweb, we view this as a masterclass in operational resilience\u2014leveraging software-defined grid management to bridge the gap between aggressive commercial timelines and physical grid constraints right here in the Lone Star State.",
+    "original_title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+    "image": "images/blog/post_594.jpg"
+  },
+  {
     "id": 593,
     "date": "Dec 23, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent engineering case studies highlight the vital role of advanced electrical and mechanical zoning in neutralizing Legionella risks within critical Texas healthcare infrastructure.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I often emphasize that operational resilience in industrial and commercial facilities extends far beyond standard power distribution. A recent engineering case study focusing on hospital domestic hot water systems underscores a crucial intersection between mechanical engineering, fluid dynamics, and electrical control systems. By implementing precise pressure zoning, integrated copper-silver ionization units, and optimized short piping runs, a major healthcare facility successfully mitigated its Legionella bacteria risk. For Texas facility managers and plant engineers, this approach serves as a masterclass in multidisciplinary system design.\n\nIn the demanding climate of Texas, where commercial and industrial complexes operate under extreme thermal loads, the reliability of ancillary building systems is paramount. Copper-silver ionization and advanced pressure-zoning systems rely on robust, uninterrupted electrical infrastructure to maintain continuous dosing and monitoring. Any power fluctuation or control loop failure can compromise water safety protocols, introducing catastrophic compliance and health risks. At AECweb, we design and maintain the redundant power pathways, sophisticated switchgear, and resilient automation networks necessary to support these critical mechanical safeguards. Ensuring that your facility's mechanical defenses are backed by uncompromised electrical engineering is not just a matter of operational efficiency\u2014it is a non-negotiable standard for modern industrial safety.",
     "original_title": "Case study: How one hospital reduced its Legionella risk",
-    "image": "images/blog/post_574.jpg"
+    "image": "logo.png"
   },
   {
     "id": 573,
