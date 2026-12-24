@@ -1,5 +1,15 @@
 [
   {
+    "id": 595,
+    "date": "Dec 24, 2026",
+    "category": "Industrial Tech",
+    "title": "Advanced Nuclear and Texas Grid Resilience: What Kairos Power\u2019s Turbine Reservation Means for C&I Infrastructure",
+    "summary": "Kairos Power\u2019s recent turbine manufacturing agreement for its Hermes 2 nuclear plant highlights a critical shift toward scalable, clean baseload power\u2014a development with profound implications for the future of industrial energy in Texas.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I keep a close eye on the macro-level shifts dictating the future of our regional power grid. Recent industry developments reveal that advanced nuclear developer Kairos Power has secured critical engineering and manufacturing capacity from Omterra (formerly Siemens Energy) for the steam turbine-generator package powering its Hermes 2 nuclear plant. While this milestone is physically unfolding in Tennessee, the ripple effects of this supply chain breakthrough signal a monumental shift for commercial and industrial (C&I) electrical infrastructure nationwide, and particularly here in Texas.\n\nFor decades, heavy industrial facilities, data centers, and manufacturing plants have wrestled with the volatile economics of grid capacity, especially in the wake of ERCOT's unique operational challenges. The integration of advanced, low-temperature fluoride salt-cooled high-temperature reactors\u2014like those developed by Kairos\u2014promises a new era of reliable, dispatchable baseload power that does not rely on fossil fuels or standard weather-dependent renewables. Securing heavy turbine manufacturing slots is historically one of the most stubborn bottlenecks in energy infrastructure deployment. By clearing this hurdle, advanced nuclear is moving swiftly from theoretical engineering to tangible grid asset.\n\nWhat does this mean for West Texas industrial operators? As microgrids and localized generation become increasingly vital for operational resilience, the maturation of advanced nuclear technology provides a blueprint for secure, high-density power generation. At AECweb, we advise our commercial clients to look beyond immediate electrical maintenance and prepare for a future where high-reliability, zero-emission baseload power reshapes industrial facility design. Staying ahead of these macro-trends ensures that your electrical distribution systems, switchgear, and backup architecture are engineered not just for today's grid, but for the next evolution of American industrial power.",
+    "original_title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+    "image": "images/blog/post_595.jpg"
+  },
+  {
     "id": 594,
     "date": "Dec 23, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "A coalition of major energy trade groups is urging the DOE to implement measured transition periods for foreign grid component restrictions to protect operational continuity across critical industrial sectors.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the evolving federal regulatory landscape concerning our power grid's supply chain. Recently, a diverse coalition representing both the renewable energy and oil and gas sectors formally petitioned the Department of Energy (DOE) to avoid abrupt, blanket restrictions on foreign-sourced grid components. For commercial and industrial facilities operating within the unique ecosystem of the Texas Interconnection (ERCOT), the availability of heavy electrical infrastructure\u2014such as high-voltage transformers, switchgear, and complex automation hardware\u2014is the literal backbone of operational resilience.\n\nWhile national security imperatives regarding our critical infrastructure are paramount, an overnight prohibition on established supply chains risks severe bottlenecks, extended lead times, and prohibitive capital expenditures for industrial plant managers. At AECweb, we advise our commercial and facility engineering clients to proactively audit their electrical distribution inventories and engage in long-term capital planning. By establishing redundancy, vetting domestic alternatives where viable, and planning for measured transition windows, Texas industrial operators can safeguard their power distribution systems against supply shocks and maintain uninterrupted operational continuity.",
     "original_title": "Power groups call on DOE to avoid \u2018blanket restrictions\u2019 on foreign grid parts",
-    "image": "images/blog/post_575.jpg"
+    "image": "logo.png"
   },
   {
     "id": 574,
