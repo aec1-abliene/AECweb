@@ -1,5 +1,15 @@
 [
   {
+    "id": 597,
+    "date": "Dec 24, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating the DOE's New Foreign Grid Equipment Rules: What Texas Industrial Facilities Must Know",
+    "summary": "The Department of Energy's draft rules on foreign grid equipment bypass blanket bans in favor of complex compliance requirements, demanding heightened vigilance from Texas commercial and industrial operators.",
+    "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the Department of Energy's (DOE) newly released draft regulations regarding foreign-sourced grid equipment. While the proposal noticeably avoids implementing blunt, blanket bans on specific international hardware\u2014a relief for supply chains currently facing long lead times\u2014industry stakeholders and legal experts are rightly characterizing the framework as incomplete and lacking critical implementation details. For the National Electrical Manufacturers Association and major investor-owned utilities alike, the devil will undeniably be in the details of the final rulemaking.\n\nFor commercial and industrial (C&I) facilities across Texas, this regulatory shift underscores a non-negotiable imperative: operational resilience begins with uncompromising supply chain visibility and robust infrastructure hardening. Operating within the isolated and highly demanding ERCOT grid means our regional industrial base cannot afford vulnerabilities within high-voltage transformers, switchgear, and digital control systems. While we await further clarification from federal regulators, facility managers and plant engineers must proactively audit their existing electrical assets, scrutinize vendor provenance, and partner with certified electrical contractors who understand how to fortify commercial power distribution against both physical and cyber supply chain risks. AECweb will continue to track these developments and provide actionable engineering guidance as the federal framework matures.",
+    "original_title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+    "image": "images/blog/post_597.jpg"
+  },
+  {
     "id": 596,
     "date": "Dec 24, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Highland Electric Fleets' integration of edge compute into bus yards reveals innovative ways to maximize power utilization without costly grid upgrades, setting a precedent for commercial and industrial electrical infrastructure in Texas.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am constantly evaluating how emerging technologies intersect with heavy industrial power demands. Recent industry developments, such as Highland Electric Fleets' integration of edge computing into heavy-duty transport depots, highlight a transformative shift in how we approach high-density electrical loads. By deploying localized data processing centers at 2-5 MW fleet sites, operators can roughly quadruple their power utilization efficiency. This ingenious approach effectively manages heavy EV charging demands without necessitating immediate, highly disruptive onsite generation or waiting years for local utility grid infrastructure upgrades.\n\nFor commercial and industrial operators across Texas, this model offers a masterclass in operational resilience and load management. Navigating the unique pressures of the ERCOT market requires forward-thinking electrical design that maximizes existing capacity while mitigating the risks of grid bottlenecks. Integrating edge compute architecture with large-scale industrial electrical systems allows facilities to intelligently cycle loads, optimize charging schedules, and harness localized data analytics in real-time. At AECweb, we view this technological convergence not just as a fleet management solution, but as a blueprint for resilient industrial electrification that keeps Texas businesses powered, efficient, and future-proofed.",
     "original_title": "Highland Electric Fleets adding edge compute to school bus yards",
-    "image": "images/blog/post_577.jpg"
+    "image": "logo.png"
   },
   {
     "id": 576,
