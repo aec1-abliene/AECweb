@@ -1,5 +1,15 @@
 [
   {
+    "id": 600,
+    "date": "Dec 25, 2026",
+    "category": "Industrial Tech",
+    "title": "Engineering Operational Resilience: Mitigating Legionella Risks in Texas Healthcare Infrastructure",
+    "summary": "Recent engineering case studies highlight how advanced pressure zoning and dedicated electrical distribution are critical for mitigating Legionella risks in critical healthcare facilities.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I often emphasize that operational resilience in Texas commercial and industrial facilities extends far beyond traditional power distribution. A recent engineering case study focusing on hospital domestic hot water systems sheds light on a critical intersection of mechanical engineering and electrical infrastructure: mitigating Legionella risks through precise system design. By implementing pressure zoning, short piping runs, and copper-silver ionization\u2014technologies that demand robust, uninterrupted power supplies\u2014facility managers can drastically improve patient safety while maintaining stringent regulatory compliance.\n\nFor Texas facilities operating under extreme thermal and environmental demands, the electrical infrastructure powering these sanitation systems must be uncompromising. Copper-silver ionization units and variable frequency drives used in advanced pressure zoning require seamless integration into existing facility electrical grids, often necessitating dedicated emergency backup systems and harmonic filtering to prevent equipment degradation. At AECweb, we view these complex mechanical upgrades not in isolation, but as vital load components that require high-reliability switchgear, precise load balancing, and proactive thermal monitoring. Ensuring that your facility's mechanical safeguards are backed by resilient electrical engineering is the ultimate defense against operational downtime and biological hazards.",
+    "original_title": "Case study: How one hospital reduced its Legionella risk",
+    "image": "images/blog/post_600.jpg"
+  },
+  {
     "id": 599,
     "date": "Dec 25, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent legislative frameworks like BAAJA introduce consolidated grid planning that promises to dramatically accelerate interconnection times for Texas commercial and industrial facilities.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I constantly evaluate the regulatory and logistical hurdles facing heavy industrial and commercial developments across the Lone Star State. The bottlenecking of electrical interconnections has historically been one of the most critical friction points for facility expansion, renewable integration, and mission-critical power deployment. However, recent developments surrounding the permitting reform encapsulated within the BAAJA framework signal a monumental shift.\n\nGaurav Sen of Aurora Energy Research rightly points out that BAAJA's consolidated grid planning requirements could fundamentally streamline how power assets are brought online. For industrial operators in Texas\u2014where demand surges driven by manufacturing growth, data centers, and the oil and gas sector continually push the limits of local infrastructure\u2014faster interconnection means reduced downtime, minimized project delays, and superior operational continuity. By eliminating redundant review layers and aligning transmission planning with actual load growth, this legislation provides a clear pathway to hardened, future-proof electrical ecosystems. AECweb will continue to monitor these regulatory shifts to ensure our clients remain at the forefront of industrial power reliability.",
     "original_title": "This could be the most consequential part of BAAJA",
-    "image": "images/blog/post_580.jpg"
+    "image": "logo.png"
   },
   {
     "id": 579,
