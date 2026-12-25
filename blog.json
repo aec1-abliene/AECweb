@@ -1,5 +1,15 @@
 [
   {
+    "id": 598,
+    "date": "Dec 25, 2026",
+    "category": "Industrial Tech",
+    "title": "Securing the Texas Grid: Navigating the DOE's New Foreign Equipment Restrictions",
+    "summary": "The U.S. Department of Energy's proposed restrictions on foreign electric equipment demand immediate supply chain auditing for Texas commercial and industrial facilities to ensure long-term operational resilience.",
+    "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, my primary directive is ensuring that the electrical infrastructure powering our clients' industrial complexes, manufacturing plants, and commercial facilities remains resilient, compliant, and secure. On December 23, the U.S. Department of Energy (DOE) took a monumental step toward fortifying our national grid by proposing a stringent regulatory framework targeting foreign-produced electric equipment used in the bulk-power system. This sweeping initiative covers critical assets ranging from heavy-duty substation transformers and generation equipment to protective relays, grid-connected inverters, and utility-scale battery energy storage systems (BESS). For facility operators across Texas, this is not merely a federal policy update; it is a critical signal to audit, evaluate, and fortify your facility's electrical supply chain.\n\nTexas operates within a unique and fiercely independent energy landscape, yet our infrastructure remains inextricably linked to the broader security of the North American bulk-power system. With the DOE empowering authorities to review, conditionally authorize, or outright prohibit transactions involving high-risk foreign components, industrial leaders must anticipate tighter compliance scrutiny and potential supply chain bottlenecks. Relying on unverified imported hardware introduces latent vulnerabilities\u2014ranging from firmware backdoors to inferior thermal tolerances\u2014that threaten continuous industrial operations. At AECweb, we advise our commercial and industrial partners to proactively transition toward domestic or allied-nation manufacturing sources for all critical switchgear, transformers, and automated control systems. By prioritizing transparency and robust engineering standards today, Texas enterprises can insulate their operations against future regulatory disruptions and safeguard their mission-critical power delivery against evolving cyber-physical threats.",
+    "original_title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+    "image": "images/blog/post_598.jpg"
+  },
+  {
     "id": 597,
     "date": "Dec 24, 2026",
     "category": "Industrial Tech",
