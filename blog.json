@@ -1,5 +1,15 @@
 [
   {
+    "id": 602,
+    "date": "Dec 28, 2026",
+    "category": "Industrial Tech",
+    "title": "Akkuyu Startup and the Imperative for Texas Industrial Resilience",
+    "summary": "As international nuclear milestones like T\u00fcrkiye's Akkuyu plant unfold, Texas commercial and industrial facilities must prioritize hyper-reliable local power architecture to insulate operations from global grid volatility.",
+    "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I monitor global energy milestones not just out of engineering curiosity, but because international infrastructure shifts directly inform our domestic vulnerabilities. Recently, Rosatom announced the physical startup of the first reactor at T\u00fcrkiye\u2019s Akkuyu nuclear power plant, a massive baseload generation project designed to feed massive amounts of continuous power into an industrializing region. For facilities managers and plant operators across Texas, this development serves as a stark reminder of the escalating global competition for reliable, continuous megawatt-scale power.\n\nHere in the Lone Star State, our industrial corridors\u2014from the Permian Basin to the bustling manufacturing hubs along the I-35 corridor\u2014operate under unique grid dynamics managed by ERCOT. Unlike nations relying heavily on centralized state-sponsored nuclear builds, Texas industrial sites must engineer their own operational resilience. When global energy markets shift or extreme weather threatens domestic generation, commercial facilities cannot afford downtime. At AECweb, we advise our C&I clients to look beyond standard utility connections and invest in robust microgrid integration, advanced switchgear, and localized redundant power systems. True industrial fortification requires treating electrical infrastructure as a mission-critical asset, ensuring that whether it is a geopolitical energy shift abroad or a localized grid failure at home, your operations remain powered, protected, and profitable.",
+    "original_title": "Russian Group Begins Bringing T\u00fcrkiye\u2019s First Nuclear Power Plant Online",
+    "image": "images/blog/post_602.jpg"
+  },
+  {
     "id": 601,
     "date": "Dec 28, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Google-backed Broadwing Energy Center sets a new benchmark in thermal generation with carbon capture, signaling the future direction of heavy-duty commercial and industrial power infrastructure.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I closely monitor pioneering energy initiatives that redefine the intersection of high-capacity generation and environmental mandates. Construction has officially begun on the 400-MW Broadwing Energy Center outside Decatur, Illinois. Backed by tech giant Google and engineered to sequester more than 2 million tons of CO2 annually on site, this project commands an unprecedented capital expenditure exceeding $7,000/kW. While rooted in the Midwest, this massive undertaking holds profound implications for the Texas commercial and industrial (C&I) landscape, where reliable baseload power and stringent operational resilience are non-negotiable.\n\nFor Texas facilities operating under ERCOT, the Broadwing model illustrates the evolving blueprint for heavy industry: pairing high-reliability natural gas generation with aggressive decarbonization technology. As power demands surge from data centers, manufacturing plants, and oil and gas operations across the Lone Star State, electrical infrastructure must adapt to support complex, tightly integrated microgrids and heavy-duty switchgear capable of managing both peak loads and advanced emission controls. At AECweb, we view these capital-intensive engineering marvels as precursors to regional standards. Facility managers and plant engineers must prepare for a future where traditional fossil-fuel assets undergo massive technological retrofits, requiring advanced electrical distribution, sophisticated automation, and uncompromising system reliability to keep Texas industry powered and competitive.",
     "original_title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-    "image": "images/blog/post_582.jpg"
+    "image": "logo.png"
   },
   {
     "id": 581,
