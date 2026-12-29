@@ -1,5 +1,15 @@
 [
   {
+    "id": 603,
+    "date": "Dec 29, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating Capacity Deficits: What AlphaGen\u2019s PJM Strategy Means for Texas Industrial Infrastructure",
+    "summary": "As power markets like PJM grapple with soaring capacity demands and debates over regulated generation, Texas commercial and industrial facilities face a parallel imperative for robust electrical infrastructure resilience.",
+    "content": "Recent discussions from AlphaGen Executive Vice President Michael Bruneau regarding the expansion of generating capacity and the potential pivot back toward regulated generation ownership highlight a critical turning point for the nation's power grid. As regional transmission organizations like PJM struggle to accommodate unprecedented large-load growth\u2014driven largely by data centers, advanced manufacturing, and industrial electrification\u2014power markets are being forced to reevaluate how generation is financed, procured, and deployed.\n\nFor commercial and industrial (C&I) operators in Texas, these national market dynamics serve as a stark warning. While ERCOT operates on an energy-only market distinct from capacity markets like PJM, the underlying pressure points remain identical: surging industrial demand, tightening reserve margins, and the critical need for absolute operational reliability. At Abilene Electrical Contractors, we advise our heavy industrial and commercial clients that relying solely on the grid is no longer a viable business continuity strategy. Securing your facility's operational resilience requires heavy-duty electrical infrastructure upgrades, including advanced switchgear, microgrid integration, and robust backup power systems capable of withstanding market volatility and grid stress.\n\nUltimately, whether the industry leans toward deregulated merchant generation or a return to regulated constructs, the boots-on-the-ground reality for Texas facilities is clear. Electrical infrastructure must be engineered to the highest standards of safety, redundancy, and efficiency. AECweb remains committed to providing West Texas industries with the strategic foresight and elite electrical engineering required to stay powered, productive, and resilient in an evolving energy landscape.",
+    "original_title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+    "image": "images/blog/post_603.jpg"
+  },
+  {
     "id": 602,
     "date": "Dec 28, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent federal permitting reform promises to alleviate crippling ERCOT interconnection bottlenecks, paving the way for unprecedented commercial and industrial electrical expansion across Texas.",
     "content": "As the Chief Electrical Engineer at Abilene Electrical Contractors, I have spent decades analyzing the operational bottlenecks that constrain our state's heavy industrial sectors. The introduction of the Bipartisan American Affordability and Jobs Act (BAAJA)\u2014widely known as the permitting reform bill\u2014marks a watershed moment for energy infrastructure investment nationwide, and its implications for the Texas grid are profound. For years, commercial enterprises, manufacturing plants, and midstream energy operators in West Texas have faced staggering delays in grid interconnection queues. These regulatory roadblocks have historically stifled capital deployment, leaving critical load growth waiting in administrative limbo.\n\nUnder the framework of BAAJA, we anticipate a streamlined pathway for heavy-duty electrical infrastructure buildout, drastically reducing the friction associated with permitting transmission lines, substations, and localized high-voltage distribution networks. For plant managers, facility directors, and industrial developers in our region, this means greater certainty when budgeting for facility expansions and microgrid integrations. At AECweb, we view this legislative shift not merely as a regulatory update, but as a direct catalyst for operational resilience. By easing interconnection bottlenecks, Texas facilities can accelerate the adoption of redundant power systems, advanced switchgear, and robust industrial automation without fearing prolonged grid-tie delays. Navigating this new era of accelerated infrastructure deployment will require seasoned electrical engineering expertise to ensure that upgraded facilities meet the highest standards of safety, compliance, and load efficiency. Now is the time for industrial stakeholders to partner with master contractors who can translate regulatory momentum into tangible, high-performance electrical architecture.",
     "original_title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-    "image": "images/blog/post_583.jpg"
+    "image": "logo.png"
   },
   {
     "id": 582,
