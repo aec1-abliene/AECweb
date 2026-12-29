@@ -1,5 +1,15 @@
 [
   {
+    "id": 604,
+    "date": "Dec 29, 2026",
+    "category": "Industrial Tech",
+    "title": "Grid Resilience Beyond Borders: What Cooperative Infrastructure Teaches Texas Industrial Power Systems",
+    "summary": "An international volunteer project bringing power to a remote Guatemalan village highlights the enduring critical importance of robust transformer manufacturing and skilled lineworker deployment in maintaining operational resilience.",
+    "content": "At Abilene Electrical Contractors, we understand that electrical infrastructure is the absolute backbone of operational continuity, whether powering a remote mountain community at 5,000 feet or scaling heavy industrial manufacturing across the Lone Star State. Recent reports detailing an international volunteer effort by U.S. electric cooperative lineworkers and distribution transformer manufacturers to electrify a Guatemalan highland village offer a timely reminder of the core tenets of our trade: meticulous engineering, heavy-duty distribution hardware, and elite field execution.\n\nFor commercial and industrial operators in Texas, the takeaway from such international grid-extension projects goes far beyond philanthropy\u2014it underscores the severe vulnerability of isolated infrastructure and the vital importance of supply chain integrity. Whether deploying high-grade transformers, securing redundant feeds, or relying on seasoned lineworkers to harden local distribution loops against extreme weather, the reliability of your facility depends entirely on the resilience of the upstream network. As ERCOT demands higher standards for industrial load management and grid stability, AECweb urges plant managers and facility directors to audit their internal distribution architectures, ensure transformer redundancy, and partner with contractors who bring uncompromising, utility-grade expertise to every commercial installation.",
+    "original_title": "Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village",
+    "image": "logo.png"
+  },
+  {
     "id": 603,
     "date": "Dec 29, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "The successful startup of the DOE's MARVEL microreactor marks a monumental shift toward localized, resilient power generation, offering a glimpse into the future of high-reliability energy for data centers and heavy industry in Texas.",
     "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the macro-level shifts in power generation that will eventually dictate our local industrial landscape. Recently, the U.S. Department of Energy\u2019s Microreactor Applications Research Validation and Evaluation (MARVEL) project achieved first criticality at the Idaho National Laboratory after six years of intensive development. For commercial and industrial (C&I) operators in Texas, this is not merely an academic milestone in nuclear physics; it is a foundational step toward solving our most pressing operational resilience challenge: guaranteed, uninterrupted baseload power.\n\nTexas industrial facilities, from petrochemical plants along the Gulf Coast to the rapidly expanding hyperscale data center hubs in Central and North Texas, operate under immense grid pressure. The MARVEL microreactor\u2014designed to deliver both clean electricity and high-temperature industrial process heat while featuring autonomous operations\u2014represents the gold standard of operational resilience. As these advanced nuclear technologies transition from federal research platforms to commercial viability, they promise to decouple mission-critical industrial loads from traditional grid vulnerabilities. At AECweb, we are already evaluating how localized microgrid architectures will integrate with next-generation thermal and electrical generation assets, ensuring that Texas heavy industry remains powered, protected, and competitive in an increasingly demanding energy market.",
     "original_title": "DOE\u2019s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
-    "image": "images/blog/post_584.jpg"
+    "image": "logo.png"
   },
   {
     "id": 583,
