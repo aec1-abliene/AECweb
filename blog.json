@@ -1,5 +1,15 @@
 [
   {
+    "id": 605,
+    "date": "Dec 30, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating the DOE\u2019s Proposed Bulk-Power Rules: What Texas Industrial Facilities Must Know",
+    "summary": "The Department of Energy's proposed bulk-power system security rules introduce complex procurement challenges that demand immediate supply-chain vigilance from Texas commercial and industrial operators.",
+    "content": "As Chief Electrical Engineer at Abilene Electrical Contractors, I am closely monitoring the Department of Energy\u2019s (DOE) newly proposed bulk-power system security rules. While these federal regulations are ostensibly designed to fortify our national critical infrastructure against foreign vulnerabilities, they carry significant implications for equipment procurement, project financing, and long-term capital planning. For industrial facilities, manufacturing plants, and commercial developers across Texas, these tightening restrictions on foreign-produced hardware mean that the margin for error in supply-chain due diligence has officially vanished.\n\nOperating within the unique landscape of the Texas grid requires an unwavering focus on operational resilience. The intersection of these proposed federal mandates and our existing state-level grid dynamics creates a complex operating environment. Procuring transformers, switchgear, and protective relay systems will now require exhaustive provenance tracking to avoid costly project delays and compliance penalties. At AECweb, we advise our industrial partners to proactively audit their supply chains, engage trusted domestic vendors, and future-proof their electrical infrastructure before these procurement bottlenecks impact your facility's expansion and continuity timelines.",
+    "original_title": "DOE\u2019s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+    "image": "images/blog/post_605.jpg"
+  },
+  {
     "id": 604,
     "date": "Dec 29, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "With national commissioning revenues surging to $1.473 billion in 2026, Texas commercial and industrial facilities must prioritize rigorous MEP verification to ensure grid resilience and operational continuity.",
     "content": "Recent industry data from the 2026 Commissioning Giants report reveals an unprecedented 48% surge in MEP and fire protection engineering design revenue, leaping to $1.473 billion from the previous year's $993.4 million. Across more than $100 billion in total project gross revenue, building owners and operators are making historic capital investments into complex electrical and mechanical systems. At Abilene Electrical Contractors, we recognize this massive influx of capital not merely as a market expansion, but as a critical mandate for rigorous system validation, especially within the demanding operational landscapes of Texas.\n\nFor industrial plants, commercial campuses, and mission-critical facilities across the Lone Star State, scaling infrastructure to meet modern capacity demands requires more than just installation\u2014it requires uncompromising commissioning. As ERCOT grid dynamics evolve and industrial electrification accelerates, the gap between installed capacity and verified operational resilience can mean the difference between seamless continuity and catastrophic downtime. AECweb urges facility directors and project stakeholders to leverage advanced testing protocols, thermal imaging, and comprehensive load-bank integration to safeguard their investments and ensure long-term power reliability in an increasingly competitive industrial sector.",
     "original_title": "Commissioning Giants saw commissioning revenue climb in 2026",
-    "image": "images/blog/post_585.jpg"
+    "image": "logo.png"
   },
   {
     "id": 584,
